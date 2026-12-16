@@ -7,7 +7,7 @@
 
 # Deep Learning for Data Science: Nexa Refinery
 
-A **Petal Pro** program from the Coral Petal AI Academy. You join Coral Petal AI as a deep learning engineer on the Nexa Refinery engagement and answer its leaders' questions with neural networks you build, train and deploy in PyTorch.
+A **Petal Pro** program from the Coral Petal AI Academy. You join Coral Petal AI as a deep learning engineer on the Nexa Refinery engagement and answer its leaders' questions with neural networks you build, train and deploy in PyTorch. You train and deploy them on Microsoft Azure with Azure Machine Learning.
 
 This repository becomes your workspace for the whole program: the setup guide, the Nexa Refinery data generator and the
 learner resources arrive here before the first lessons open.
